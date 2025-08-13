@@ -23,3 +23,70 @@ Contributions to this project are welcome. Here are some ways you can contribute
 ## Acknowledgements
 
 This project is inspired by and built as a clone of the Airbnb website. Special thanks to the Airbnb team for their great work.
+
+## Requirements
+
+Before you begin, ensure you have the following installed:
+
+- **Node.js**: (version >= 14)
+- **npm** or **yarn**: Package manager
+- **MongoDB**: Database for storing data
+- **Next.js**: React framework for server-side rendering and static site generation
+
+## Installation (Ubuntu)
+
+Follow these steps to set up the project on an Ubuntu machine:
+
+1.  **Install MongoDB:**
+
+    ```shell
+    sudo apt update
+    sudo apt install mongodb
+    ```
+
+2.  **Start MongoDB service:**
+
+    ```shell
+    sudo systemctl start mongodb
+    ```
+
+3.  **Clone the repository:**
+
+    ```shell
+    git clone <repository-url>
+    cd airbnb-clone
+    ```
+
+4.  **Install dependencies:**
+
+    Using npm:
+
+    ```shell
+    npm install
+    ```
+
+    Or using yarn:
+
+    ```shell
+    yarn install
+    ```
+
+5.  **Configure environment variables:**
+
+    Create a `.env` file in the project root directory. You can use the `.env.example` file as a template.  Make sure to configure your MongoDB connection string.
+
+6.  **Run the application:**
+
+    ```shell
+    npm run dev
+    ```
+
+    Or using yarn:
+
+    ```shell
+    yarn dev
+    ```
+
+7. **Access the application:**
+
+    Open your web browser and navigate to `http://localhost:3000` to access the application.
